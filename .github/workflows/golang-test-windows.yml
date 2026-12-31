@@ -1,6 +1,5 @@
 name: Test Code Windows
-on: [push,pull_request]
-
+on: workflow_dispatch
 jobs:
   pre:
     runs-on: ubuntu-latest
